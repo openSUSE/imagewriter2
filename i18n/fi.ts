@@ -85,7 +85,7 @@
     <message>
         <location filename="../gpgchecksumtask.cpp" line="57"/>
         <source>Download skipped, checksum verified</source>
-        <translation>Ohitettiin lataus, tarkistussumma tarkistettu</translation>
+        <translation>Lataus ohitettu, tarkistussumma varmistettu</translation>
     </message>
     <message>
         <location filename="../gpgchecksumtask.cpp" line="71"/>
@@ -153,12 +153,12 @@
     <message>
         <location filename="../imagedownloadtask.cpp" line="134"/>
         <source>Download finished, but checksum failed</source>
-        <translation>Lataus valmis mutta tarkistussumma epäonnistui</translation>
+        <translation>Lataus valmis, mutta tarkistussumma epäonnistui</translation>
     </message>
     <message>
         <location filename="../imagedownloadtask.cpp" line="139"/>
         <source>Download finished, could not rename</source>
-        <translation>Lataus valmis, nimeä ei voi muuttaa</translation>
+        <translation>Lataus valmis, nimeä ei voitu muuttaa</translation>
     </message>
     <message>
         <location filename="../imagedownloadtask.cpp" line="145"/>
@@ -173,7 +173,7 @@
     <message>
         <location filename="../imagedownloadtask.cpp" line="170"/>
         <source>Download skipped, found in cache</source>
-        <translation>Ohitettiin lataus: löytyi välimuistista</translation>
+        <translation>Lataus ohitettu, löytyi välimuistista</translation>
     </message>
     <message>
         <location filename="../imagedownloadtask.cpp" line="178"/>
@@ -249,7 +249,7 @@
     <message>
         <location filename="../metadatadownloadtask.cpp" line="75"/>
         <source>Metadata download failed, cache not available</source>
-        <translation>Metatietojen lataus epäonnistui eikä välimuistia ole käytettävissä</translation>
+        <translation>Metatietojen lataus epäonnistui, välimuisti ei ole käytettävissä</translation>
     </message>
     <message>
         <location filename="../metadatadownloadtask.cpp" line="87"/>
@@ -341,7 +341,7 @@
     <message>
         <location filename="../usbimagewritertask.cpp" line="108"/>
         <source>Starting write</source>
-        <translation>Aletaan kirjoittaa</translation>
+        <translation>Aloitetaan kirjoittaminen</translation>
     </message>
     <message>
         <location filename="../usbimagewritertask.cpp" line="127"/>
